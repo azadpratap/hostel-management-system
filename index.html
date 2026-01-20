@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Management System</h1>
+        
+        <div class="form-container"  >
+            <h2>Add New Guest</h2>
+            <form id="guestForm" action="" >
+                <div class="form-group">
+                    <input type="text" id="firstName" required placeholder="First Name">
+                    <input type="text" id="lastName" required placeholder="Last Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder="Email">
+                    <input type="tel" id="phone" required placeholder="Phone">
+                </div>
+                <div class="form-group">
+                    <input type="number" id="roomNumber" required placeholder="Room Number">
+                </div>
+                <div class="form-group">
+                    <input type="date" id="checkInDate" required>
+                    <input type="date" id="checkOutDate" required>
+                </div>
+                <button type="submit">Add Guest</button>
+            </form>
+        </div>
+
+        <div class="guests-container">
+            <h2>Guest Records</h2>
+            <div id="guestsList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
